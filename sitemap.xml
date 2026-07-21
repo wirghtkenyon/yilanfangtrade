@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    <url>
+        <loc>https://yilanfangtrade.com/</loc>
+        <lastmod>2026-03-15</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yilanfangtrade.com/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://yilanfangtrade.com/"/>
+        <image:image>
+            <image:loc>https://yilanfangtrade.com/images/og-image.png</image:loc>
+            <image:title>yilanfangtrade.com - Tech Innovation × User Experience Studio</image:title>
+            <image:caption>Research-driven engineering studio from Bristol &amp; Bath Science Park</image:caption>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://yilanfangtrade.com/services.html</loc>
+        <lastmod>2026-03-15</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yilanfangtrade.com/services.html"/>
+    </url>
+    <url>
+        <loc>https://yilanfangtrade.com/advantages.html</loc>
+        <lastmod>2026-03-15</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yilanfangtrade.com/advantages.html"/>
+    </url>
+    <url>
+        <loc>https://yilanfangtrade.com/news.html</loc>
+        <lastmod>2026-03-15</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yilanfangtrade.com/news.html"/>
+    </url>
+    <url>
+        <loc>https://yilanfangtrade.com/contact.html</loc>
+        <lastmod>2026-03-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yilanfangtrade.com/contact.html"/>
+    </url>
+    <url>
+        <loc>https://yilanfangtrade.com/privacy-policy.html</loc>
+        <lastmod>2026-03-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yilanfangtrade.com/privacy-policy.html"/>
+    </url>
+    <url>
+        <loc>https://yilanfangtrade.com/terms-of-service.html</loc>
+        <lastmod>2026-03-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://yilanfangtrade.com/terms-of-service.html"/>
+    </url>
+</urlset>

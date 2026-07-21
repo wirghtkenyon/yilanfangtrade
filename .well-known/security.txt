@@ -1,0 +1,5 @@
+Contact: mailto:contact@yilanfangtrade.com
+Contact: mailto:support@yilanfangtrade.com
+Expires: 2027-03-15T23:59:59z
+Preferred-Languages: en
+Canonical: https://yilanfangtrade.com/.well-known/security.txt
